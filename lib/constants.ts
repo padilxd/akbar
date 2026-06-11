@@ -32,6 +32,6 @@ export const TIMELINE_DATA = [
 export const GALLERY_IMAGES = [
   { src: "/gallery1.jpeg", alt: "Well Well Well", size: "md:col-span-2 md:row-span-2" },
   { src: "/gallery2.jpeg", alt: "Silau gak", size: "md:col-span-1 md:row-span-1" },
-  { src: "/gallery3.jpeg", alt: "Persaudaraan Firefighter", size: "md:col-span-1 md:row-span-2" },
-  { src: "/gallery4.jpeg", alt: "Aksi Garang Melawan Api", size: "md:col-span-1 md:row-span-1" },
+  { src: "/gallery3.jpeg", alt: "Tak sawat tugu lo", size: "md:col-span-1 md:row-span-2" },
+  { src: "/gallery4.jpeg", alt: "Kebelet ngeseng", size: "md:col-span-1 md:row-span-1" },
 ];

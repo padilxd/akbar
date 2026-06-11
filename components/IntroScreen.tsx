@@ -1,6 +1,6 @@
 "use client";
 import { motion, AnimatePresence } from "framer-motion";
-import { ShieldAlert, FlameKindling } from "lucide-react";
+import { FlameKindling } from "lucide-react";
 
 interface IntroScreenProps {
   onUnlock: () => void;
@@ -20,11 +20,11 @@ export default function IntroScreen({ onUnlock, isVisible }: IntroScreenProps) {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] md:w-[600px] h-[300px] md:h-[600px] bg-brand-red/10 rounded-full blur-[120px] pointer-events-none" />
 
           {/* Premium Glass Column / Card Dashboard */}
-          <motion.div 
+          <motion.div
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="w-full max-w-4xl glass-premium rounded-[32px] p-8 md:p-16 text-center relative overflow-hidden shadow-[0_0_80px_rgba(0,0,0,0.8)] border border-white/10 flex flex-col items-center justify-center"
+            className="w-full max-w-4xl glass-premium rounded-[32px] p-8 md:p-16 text-center relative overflow-auto shadow-[0_0_80px_rgba(0,0,0,0.8)] border border-white/10 flex flex-col items-center justify-center"
           >
             {/* Background Texture Geometric */}
             <div className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,0.02)_1px,transparent_1px)] [background-size:16px_16px] opacity-60" />
@@ -37,12 +37,14 @@ export default function IntroScreen({ onUnlock, isVisible }: IntroScreenProps) {
               </div>
             </div>
 
-            <p className="text-xs tracking-[0.4em] text-brand-gold uppercase font-mono mb-4">PREMIUM TRIBUTE PORTAL</p>
-            
+            <p className="text-xs tracking-[0.4em] text-brand-gold uppercase font-mono mb-4">
+              PREMIUM TRIBUTE PORTAL
+            </p>
+
             <h1 className="text-4xl md:text-7xl font-black uppercase tracking-tight text-gradient-gold mb-6 leading-[1.1]">
               Selamat <br className="md:hidden" /> Ulang Tahun
             </h1>
-            
+
             <div className="w-24 h-[1px] bg-gradient-to-r from-transparent via-brand-red to-transparent mb-6" />
 
             <p className="text-gray-400 text-sm md:text-lg max-w-xl mx-auto leading-relaxed font-light mb-10">
@@ -62,3 +64,4 @@ export default function IntroScreen({ onUnlock, isVisible }: IntroScreenProps) {
     </AnimatePresence>
   );
 }
+
