@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #050505;
+  --color-brand-red: #FF3B30;
+  --color-brand-orange: #FF6A00;
+  --color-brand-gold: #FFD700;
+  --color-brand-charcoal: #1A1A1A;
+}
+
+:root {
+  color-scheme: dark;
+  color: #ffffff;
+  background-color: #050505;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01" 1, "cv02" 1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at top left, rgba(255, 59, 48, 0.14), transparent 22%),
+    radial-gradient(circle at bottom right, rgba(255, 214, 0, 0.10), transparent 18%),
+    linear-gradient(180deg, #050505 0%, #090909 100%);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(255, 59, 48, 0.7);
+  color: #fff;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255, 214, 0, 0.06), transparent 28%),
+              radial-gradient(circle at top right, rgba(255, 59, 48, 0.05), transparent 22%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Kapsul Kolom Glassmorphism Kelas Enterprise */
+.glass-premium {
+  background: rgba(18, 18, 18, 0.72) !important;
+  backdrop-filter: blur(24px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(180%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 30px 120px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Sistem Gradasi Tipografi Apple & Stripe */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #ffffff 10%, #ffd700 55%, #ff6a00 100%);
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.text-gradient-fire {
+  background: linear-gradient(135deg, #ff3b30 0%, #ff6a00 45%, #ffd700 100%);
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.bg-radial-gradient {
+  background-image: radial-gradient(circle at center, rgba(255, 59, 48, 0.18), transparent 35%);
+}
+
+/* Animasi Intuitif Latar Belakang */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(1.02); }
+  to { opacity: 1; transform: scale(1); }
+}
